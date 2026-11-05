@@ -476,9 +476,9 @@ export default function Page() {
         </div>
 
         <nav className="hidden items-center gap-6 text-sm text-white/70 md:flex">
-          {/* Meet Me and Reviews share the gradient treatment and sit together,
-              so the two highlighted destinations read as a deliberate pair
-              rather than one accent stranded among plain links. */}
+          {/* One rule, so the header reads the same at every width: the three
+              destinations that get a pill on mobile get the gradient here, and
+              they sit together. Everything else stays a plain link. */}
           <a
             className="bg-gradient-to-r from-[#FFC86A] to-[#FF4FB8] bg-clip-text font-semibold text-transparent transition hover:brightness-110"
             href="#meet"
@@ -491,6 +491,12 @@ export default function Page() {
           >
             Reviews
           </a>
+          <a
+            className="bg-gradient-to-r from-[#FFC86A] to-[#FF4FB8] bg-clip-text font-semibold text-transparent transition hover:brightness-110"
+            href="#contact"
+          >
+            Contact
+          </a>
           <a className="hover:text-white" href="#menus">
             Packages
           </a>
@@ -499,9 +505,6 @@ export default function Page() {
           </a>
           <a className="hover:text-white" href="#faq">
             FAQ
-          </a>
-          <a className="hover:text-white" href="#contact">
-            Contact
           </a>
         </nav>
 
@@ -529,26 +532,16 @@ export default function Page() {
               >
                 Gallery
               </a>
-              <a
-                href="#reviews"
-                onClick={() => setMobileOpen(false)}
-                className="border-b border-white/5 px-5 py-3.5 text-white/80 transition hover:bg-white/5 hover:text-white"
-              >
-                Reviews
-              </a>
+              {/* Meet Me, Reviews and Contact are deliberately absent: they are
+                  the three pills sitting right beside this button, which stay
+                  visible while the menu is open. Repeating them here listed the
+                  same destination twice on one screen. */}
               <a
                 href="#faq"
                 onClick={() => setMobileOpen(false)}
                 className="border-b border-white/5 px-5 py-3.5 text-white/80 transition hover:bg-white/5 hover:text-white"
               >
                 FAQ
-              </a>
-              <a
-                href="#contact"
-                onClick={() => setMobileOpen(false)}
-                className="border-b border-white/5 px-5 py-3.5 text-white/80 transition hover:bg-white/5 hover:text-white"
-              >
-                Contact
               </a>
               <a
                 href="#contact"
