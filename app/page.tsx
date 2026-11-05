@@ -460,6 +460,17 @@ export default function Page() {
                 </span>
                 <span className="sip-meet-arrow text-[9px] font-bold text-[#FF4FB8]">↓</span>
               </a>
+
+              <a
+                href="#contact"
+                aria-label="Call, text or email us"
+                className="sip-meet-pill inline-flex items-center gap-1 rounded-full border border-[#FFC86A]/45 bg-white/[0.06] px-2 py-[3px] backdrop-blur transition active:scale-95"
+              >
+                <span className="bg-gradient-to-r from-[#FFC86A] to-[#FF4FB8] bg-clip-text text-[10px] font-semibold text-transparent">
+                  Contact
+                </span>
+                <span className="sip-meet-arrow text-[9px] font-bold text-[#FF4FB8]">↓</span>
+              </a>
             </div>
           </div>
         </div>
@@ -802,10 +813,42 @@ export default function Page() {
                 Submit the form and we&apos;ll respond with availability + options.
               </p>
 
-              <div className="mt-6 space-y-2 text-sm text-white/75">
-                <div>
-                  <span className="text-white/60">Email:</span>{" "}
-                  <span className="font-semibold">sipandslayllc@gmail.com</span>
+              {/* Both are real tel:/mailto: links, not plain text. On a phone
+                  the number dials and the address opens mail with one tap,
+                  which is the whole point of putting them here. */}
+              <div className="mt-6 rounded-2xl border border-white/[0.12] bg-black/25 p-5">
+                <div className="text-[11px] font-medium uppercase tracking-[0.28em] text-[#FFC86A]">
+                  Prefer to call or text?
+                </div>
+
+                <div className="mt-3 text-sm text-white/55">Nikki &middot; Owner</div>
+
+                <div className="mt-4">
+                  <div className="text-[11px] font-medium uppercase tracking-[0.2em] text-white/40">
+                    Cell
+                  </div>
+                  <a
+                    href="tel:+16306665882"
+                    className="mt-0.5 inline-block text-base font-semibold tracking-tight text-[#EEA884] transition hover:brightness-110 md:text-lg"
+                  >
+                    630-666-5882
+                  </a>
+                </div>
+
+                <div className="mt-4">
+                  <div className="text-[11px] font-medium uppercase tracking-[0.2em] text-white/40">
+                    Email
+                  </div>
+                  <a
+                    href="mailto:sipandslayllc@gmail.com"
+                    className="mt-0.5 block break-all text-sm font-medium text-[#EEA884] transition hover:brightness-110"
+                  >
+                    sipandslayllc@gmail.com
+                  </a>
+                </div>
+
+                <div className="mt-4 border-t border-white/10 pt-3 text-xs text-white/45">
+                  Serving Chicagoland &amp; surrounding suburbs
                 </div>
               </div>
             </div>
@@ -1022,6 +1065,24 @@ export default function Page() {
         <footer className="relative mx-auto mt-10 max-w-6xl px-2 text-center text-xs text-white/45">
           <div>
             © {new Date().getFullYear()} Sip &amp; Slay LLC • Luxury Event Services • Chicagoland
+          </div>
+
+          {/* A footer is where people instinctively look for a phone number,
+              so it is repeated here rather than living only in the form. */}
+          <div className="mt-2 flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5">
+            <a
+              href="tel:+16306665882"
+              className="font-medium text-white/70 transition hover:text-[#FFC86A]"
+            >
+              630-666-5882
+            </a>
+            <span className="h-1 w-1 rounded-full bg-gradient-to-r from-[#FFC86A] to-[#FF4FB8]" />
+            <a
+              href="mailto:sipandslayllc@gmail.com"
+              className="font-medium text-white/70 transition hover:text-[#FFC86A]"
+            >
+              sipandslayllc@gmail.com
+            </a>
           </div>
 
           <div className="mt-2 flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 text-white/35">
