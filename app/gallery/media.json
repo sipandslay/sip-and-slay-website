@@ -24,12 +24,6 @@
       "height": 2000,
       "alt": "Sip & Slay bar setup with themed menus, signage and fringe trim at a Chicagoland celebration"
     },
-    "expresso event.jpg": {
-      "added": "2026-12-14T20:53:17.083Z",
-      "width": 1500,
-      "height": 2000,
-      "alt": "Espresso, French and dirty martinis served under a custom Merry Martinis menu by Sip & Slay"
-    },
     "ice cream bar.jpg": {
       "added": "2026-12-14T20:53:03.905Z",
       "width": 1500,
@@ -202,6 +196,11 @@
     }
   },
   "menus": {
+    "expresso event.jpg": {
+      "added": "2026-12-14T21:55:45.843Z",
+      "width": 1500,
+      "height": 2000
+    },
     "menu.jpeg": {
       "added": "2026-12-14T21:18:59.000Z",
       "width": 1800,
