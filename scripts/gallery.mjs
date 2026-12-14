@@ -55,6 +55,28 @@ function backup(folder, file) {
   if (!fs.existsSync(dest)) fs.copyFileSync(path.join(GALLERY, folder, file), dest);
 }
 
+// Average colour of the two edges that will meet empty frame space (left and
+// right for a tall image, top and bottom for a wide one), for filling that
+// space so a collage looks like its paper simply continues.
+async function edgeColor(folder, file) {
+  const { data, info } = await sharp(fs.readFileSync(path.join(GALLERY, folder, file)))
+    .removeAlpha()
+    .raw()
+    .toBuffer({ resolveWithObject: true });
+  const { width: W, height: H } = info;
+  const sum = [0, 0, 0];
+  let n = 0;
+  const add = (x, y) => {
+    const i = (y * W + x) * 3;
+    sum[0] += data[i]; sum[1] += data[i + 1]; sum[2] += data[i + 2]; n++;
+  };
+  for (let k = 0; k < 6; k++) {
+    if (H > W) for (let y = 0; y < H; y++) { add(k, y); add(W - 1 - k, y); }
+    else for (let x = 0; x < W; x++) { add(x, k); add(x, H - 1 - k); }
+  }
+  return "#" + sum.map((v) => Math.round(v / n).toString(16).padStart(2, "0")).join("");
+}
+
 async function processImage(folder, file) {
   const full = path.join(GALLERY, folder, file);
   const meta = await sharp(fs.readFileSync(full)).metadata();
@@ -153,7 +175,9 @@ for (const folder of FOLDERS) {
 
     if (isImage) {
       const r = await processImage(folder, file);
-      after[r.file] = { ...prev, ...before[r.file], added, width: r.width, height: r.height };
+      const entry = { ...prev, ...before[r.file], added, width: r.width, height: r.height };
+      if (entry.fit === "contain" && !entry.bg) entry.bg = await edgeColor(folder, r.file);
+      after[r.file] = entry;
     } else {
       const r = processVideo(folder, file);
       const entry = { ...prev, ...before[r.file], added, poster: r.poster };

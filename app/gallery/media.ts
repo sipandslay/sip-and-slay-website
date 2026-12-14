@@ -24,6 +24,8 @@ export type MediaItem = {
   featured: boolean;
   /** "contain" for designed collages and flyers, which must not be cropped. */
   fit: "cover" | "contain";
+  /** For "contain": the image's edge colour, used to fill the rest of the frame. */
+  bg?: string;
 };
 
 type Entry = {
@@ -34,6 +36,7 @@ type Entry = {
   poster?: string;
   featured?: boolean;
   fit?: "cover" | "contain";
+  bg?: string;
 };
 
 const IMAGE = /\.(jpe?g|png|webp|avif|gif)$/i;
@@ -69,6 +72,7 @@ export function loadGallery(folder: GalleryFolder, defaultAlt: string): MediaIte
         added: e.added ?? buildTime,
         featured: Boolean(e.featured),
         fit: e.fit ?? "cover",
+        bg: e.bg,
       };
     })
     .sort(

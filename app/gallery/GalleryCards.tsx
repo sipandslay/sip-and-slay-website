@@ -29,7 +29,14 @@ export function PhotoCard({
           whole instead (fit "contain"), since cropping would cut off their
           text. The featured portrait is anchored near the top so the crop
           never takes the top of the head. */}
-      <div className="aspect-square h-full bg-black">
+      {/* A collage is shown whole, and the frame around it is filled with
+          the collage's own edge colour (sampled by `npm run gallery`), so it
+          reads as the collage's paper carrying on to the edge rather than as
+          bars. Photographs are cropped to fill instead. */}
+      <div
+        className="aspect-square h-full bg-black"
+        style={item.fit === "contain" && item.bg ? { backgroundColor: item.bg } : undefined}
+      >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={item.src}
@@ -83,20 +90,23 @@ export function MenuCard({ item }: { item: Photo }) {
       <figure className={cardShell}>
         <div className={cornerGlow} />
 
-        {/* Natural height, not a fixed frame. A menu cannot be cropped without
-            cutting off drink names, and a fixed frame letterboxed the three
-            that are not 2:3 -- so the card sizes to each image instead and no
-            bar can exist inside it. The width/height attributes keep the space
-            reserved so the grid still does not jump while loading. */}
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={item.src}
-          alt={item.alt}
-          width={item.width}
-          height={item.height}
-          loading="lazy"
-          className="block h-auto w-full bg-black object-contain"
-        />
+        {/* One 2:3 frame for every card, so rows line up. The designed menus
+            are all exactly 2:3 and fill it with no cropping. The photos of
+            menus on stands are 3:4, so filling the frame trims a sliver of
+            background off each side; the menu itself sits in the middle. (A
+            natural-height card made those photos end shorter than their
+            neighbours.) */}
+        <div className="aspect-[2/3] bg-black">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={item.src}
+            alt={item.alt}
+            width={item.width}
+            height={item.height}
+            loading="lazy"
+            className="block h-full w-full object-cover"
+          />
+        </div>
 
         {/* Enlarge affordance only, no caption — the menu art speaks for itself. */}
         <span

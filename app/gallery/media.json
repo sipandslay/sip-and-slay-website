@@ -60,35 +60,40 @@
       "width": 1536,
       "height": 1024,
       "alt": "Wedding collage: custom Sip & Slay cocktail menu, bar setup and guests celebrating",
-      "fit": "contain"
+      "fit": "contain",
+      "bg": "#f8ece0"
     },
     "workday event.jpg": {
       "added": "2026-12-14T20:50:58.919Z",
       "width": 1024,
       "height": 1536,
       "alt": "Corporate end-of-summer party collage: Sip & Slay bar carts, menu and guests",
-      "fit": "contain"
+      "fit": "contain",
+      "bg": "#edf1f7"
     },
     "fifty_event.jpg": {
       "added": "2026-12-14T20:50:20.622Z",
       "width": 1122,
       "height": 1402,
       "alt": "50th birthday collage: custom Sip & Slay cocktail menu and bar setup",
-      "fit": "contain"
+      "fit": "contain",
+      "bg": "#fcf3e6"
     },
     "ashley_event.jpg": {
       "added": "2026-12-14T20:50:00.000Z",
       "width": 1024,
       "height": 1536,
       "alt": "Celebration collage: Sip & Slay bar, flower wall, guests and custom menu",
-      "fit": "contain"
+      "fit": "contain",
+      "bg": "#fbeedb"
     },
     "asyrian event.jpg": {
       "added": "2026-12-14T20:50:00.000Z",
       "width": 1086,
       "height": 1448,
       "alt": "Outdoor celebration collage: Sip & Slay white bar, floral decor and custom mocktail menu",
-      "fit": "contain"
+      "fit": "contain",
+      "bg": "#f6ecdd"
     },
     "setup2.jpg": {
       "added": "2026-09-04T17:19:26.814Z",
