@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# full-size gallery originals (scripts/gallery.mjs keeps them; never deployed)
+/gallery-originals/

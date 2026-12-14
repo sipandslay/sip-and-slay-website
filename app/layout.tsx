@@ -130,7 +130,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={script.variable}>
+    // theme-christmas switches on the snow and the Santa hat (see globals.css).
+    // Remove it when the season is over.
+    <html lang="en" className={`${script.variable} theme-christmas`}>
       <body>
         <script
           type="application/ld+json"

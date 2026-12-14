@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const tabs = [
-  { href: "/gallery", label: "Event Photos" },
+  { href: "/gallery", label: "Events" },
   { href: "/gallery/menus", label: "Custom Menus" },
   { href: "/gallery/sips", label: "Sips & Sweets" },
 ];

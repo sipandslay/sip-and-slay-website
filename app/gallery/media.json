@@ -1,0 +1,291 @@
+{
+  "events": {
+    "radio.mp4": {
+      "added": "2026-12-14T21:19:07.000Z",
+      "poster": "radio-poster.jpg",
+      "width": 720,
+      "height": 1280
+    },
+    "icecream.mp4": {
+      "added": "2026-12-14T21:07:47.228Z",
+      "poster": "icecream-poster.jpg",
+      "width": 720,
+      "height": 1280
+    },
+    "bride event.jpg": {
+      "added": "2026-12-14T20:56:32.286Z",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Pink-and-gold bridal shower sign over a fireplace at a Sip & Slay event"
+    },
+    "heavy event.jpg": {
+      "added": "2026-12-14T20:53:34.689Z",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Sip & Slay bar setup with themed menus, signage and fringe trim at a Chicagoland celebration"
+    },
+    "expresso event.jpg": {
+      "added": "2026-12-14T20:53:17.083Z",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Espresso, French and dirty martinis served under a custom Merry Martinis menu by Sip & Slay"
+    },
+    "ice cream bar.jpg": {
+      "added": "2026-12-14T20:53:03.905Z",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Sip & Slay ice cream sundae cart with a toppings bar and custom menu"
+    },
+    "new bar.jpg": {
+      "added": "2026-12-14T20:52:51.433Z",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Sip & Slay black-and-gold canopy cart set up for an event"
+    },
+    "blank event.jpg": {
+      "added": "2026-12-14T20:52:18.861Z",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Sip & Slay black bar cart with a happy hour menu, overlooking the city at night"
+    },
+    "fireplace event.jpg": {
+      "added": "2026-12-14T20:52:04.094Z",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Sip & Slay bar set up in an event space with custom menus and a bottle display"
+    },
+    "bartender.jpg": {
+      "featured": true,
+      "added": "2026-12-14T20:51:51.965Z",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Sip & Slay bartender holding a cocktail shaker behind the bar"
+    },
+    "ever after event.jpg": {
+      "added": "2026-12-14T20:51:11.389Z",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Wedding collage: custom Sip & Slay cocktail menu, bar setup and guests celebrating",
+      "fit": "contain"
+    },
+    "workday event.jpg": {
+      "added": "2026-12-14T20:50:58.919Z",
+      "width": 1024,
+      "height": 1536,
+      "alt": "Corporate end-of-summer party collage: Sip & Slay bar carts, menu and guests",
+      "fit": "contain"
+    },
+    "fifty_event.jpg": {
+      "added": "2026-12-14T20:50:20.622Z",
+      "width": 1122,
+      "height": 1402,
+      "alt": "50th birthday collage: custom Sip & Slay cocktail menu and bar setup",
+      "fit": "contain"
+    },
+    "ashley_event.jpg": {
+      "added": "2026-12-14T20:50:00.000Z",
+      "width": 1024,
+      "height": 1536,
+      "alt": "Celebration collage: Sip & Slay bar, flower wall, guests and custom menu",
+      "fit": "contain"
+    },
+    "asyrian event.jpg": {
+      "added": "2026-12-14T20:50:00.000Z",
+      "width": 1086,
+      "height": 1448,
+      "alt": "Outdoor celebration collage: Sip & Slay white bar, floral decor and custom mocktail menu",
+      "fit": "contain"
+    },
+    "white bar.jpg": {
+      "added": "2026-12-14T20:48:44.383Z",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Sip & Slay white bar ready for an outdoor event"
+    },
+    "setup2.jpg": {
+      "added": "2026-09-04T17:19:26.814Z",
+      "width": 2000,
+      "height": 1496,
+      "alt": "Sip & Slay bartender serving from an outdoor pavilion bar with a custom menu"
+    },
+    "setup.jpg": {
+      "added": "2026-09-04T17:19:09.751Z",
+      "width": 1496,
+      "height": 2000,
+      "alt": "Sip & Slay black bar cart set up on a balcony"
+    },
+    "event-setup.jpg": {
+      "alt": "Sip & Slay bar cart styled with a custom mocktail menu, gold accents and tip station",
+      "added": "2026-07-28T19:30:14.000Z",
+      "width": 1800,
+      "height": 1350
+    },
+    "backyard-bar-cart.jpg": {
+      "alt": "Sip & Slay backyard bar cart setup with custom cocktail menu and string lights",
+      "added": "2026-07-13T19:42:06.000Z",
+      "width": 1600,
+      "height": 2000
+    }
+  },
+  "sips": {
+    "fancy drink.jpg": {
+      "added": "2026-12-14T20:56:08.199Z",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Pink sugar-rimmed cocktail with a lychee garnish, made by Sip & Slay"
+    },
+    "cookie drink.jpg": {
+      "added": "2026-12-14T20:55:00.531Z",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Cookies-and-cream cocktail with a chocolate rim, made by Sip & Slay"
+    },
+    "bow drink.jpg": {
+      "added": "2026-12-14T20:54:49.511Z",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Foamy pink cocktail topped with a bow design, made by Sip & Slay"
+    },
+    "heetah drink.jpg": {
+      "added": "2026-12-14T20:53:51.440Z",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Cheetah-print dusted cocktail made by Sip & Slay"
+    },
+    "pear drink.jpg": {
+      "added": "2026-12-14T20:52:35.473Z",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Pink lemonade mocktail in front of a custom Sip & Slay bar menu"
+    },
+    "red drink.mp4": {
+      "added": "2026-12-14T20:49:42.489Z",
+      "poster": "red drink-poster.jpg",
+      "width": 720,
+      "height": 1280
+    },
+    "sip.jpg": {
+      "added": "2026-09-04T19:05:02.695Z",
+      "width": 1500,
+      "height": 2000,
+      "alt": "Raspberry mocktail beside a custom Sip & Slay menu at an outdoor event"
+    },
+    "event-drinks.jpg": {
+      "alt": "Sip & Slay signature mocktails poured and garnished at a Chicago event",
+      "added": "2026-07-28T19:33:36.000Z",
+      "width": 1469,
+      "height": 1918
+    },
+    "dessert-drink-spread.jpg": {
+      "alt": "Sip & Slay dessert and drink spread — waffle pops, ice cream sundaes and flavored drinks under the neon sign",
+      "added": "2026-07-13T19:42:06.000Z",
+      "width": 1122,
+      "height": 1402
+    },
+    "clip2.mp4": {
+      "width": 480,
+      "height": 854,
+      "added": "2026-04-24T20:04:30.000Z",
+      "poster": "clip2-poster.png"
+    },
+    "clip1.mp4": {
+      "width": 480,
+      "height": 854,
+      "added": "2026-04-24T20:04:28.000Z",
+      "poster": "clip1-poster.png"
+    },
+    "clip3.mp4": {
+      "added": "2026-02-18T20:43:00.000Z",
+      "width": 576,
+      "height": 1024,
+      "poster": "clip3-poster.jpg"
+    }
+  },
+  "menus": {
+    "menu.jpeg": {
+      "added": "2026-12-14T21:18:59.000Z",
+      "width": 1800,
+      "height": 2400
+    },
+    "menu2.jpeg": {
+      "added": "2026-12-14T21:18:59.000Z",
+      "width": 1800,
+      "height": 2400
+    },
+    "menu15.png": {
+      "added": "2026-09-04T17:18:52.017Z",
+      "width": 1023,
+      "height": 1537
+    },
+    "menu14.png": {
+      "added": "2026-09-04T17:18:43.492Z",
+      "width": 1024,
+      "height": 1536
+    },
+    "menu13.jpeg": {
+      "added": "2026-09-04T17:18:36.845Z",
+      "width": 1597,
+      "height": 2400
+    },
+    "menu12.jpeg": {
+      "added": "2026-09-04T17:18:23.067Z",
+      "width": 1597,
+      "height": 2400
+    },
+    "menu11.jpeg": {
+      "added": "2026-09-04T17:17:30.790Z",
+      "width": 1800,
+      "height": 2400
+    },
+    "menu10.png": {
+      "added": "2026-09-04T17:16:44.857Z",
+      "width": 1024,
+      "height": 1536
+    },
+    "menu1.jpeg": {
+      "added": "2026-08-24T15:39:03.000Z",
+      "width": 1024,
+      "height": 1536
+    },
+    "menu2.png": {
+      "added": "2026-08-24T15:39:03.000Z",
+      "width": 1024,
+      "height": 1536
+    },
+    "menu3.png": {
+      "added": "2026-08-24T15:39:03.000Z",
+      "width": 1024,
+      "height": 1536
+    },
+    "menu4.png": {
+      "added": "2026-08-24T15:39:03.000Z",
+      "width": 1024,
+      "height": 1536
+    },
+    "menu5.png": {
+      "added": "2026-08-24T15:39:03.000Z",
+      "width": 1024,
+      "height": 1536
+    },
+    "menu6.png": {
+      "added": "2026-08-24T15:39:03.000Z",
+      "width": 1024,
+      "height": 1536
+    },
+    "menu7.png": {
+      "added": "2026-08-24T15:39:03.000Z",
+      "width": 1024,
+      "height": 1536
+    },
+    "menu8.png": {
+      "added": "2026-08-24T15:39:03.000Z",
+      "width": 1024,
+      "height": 1536
+    },
+    "menu9.png": {
+      "added": "2026-08-24T15:39:03.000Z",
+      "width": 1024,
+      "height": 1536
+    }
+  }
+}

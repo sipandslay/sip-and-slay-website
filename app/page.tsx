@@ -37,6 +37,69 @@ const StarRating = () => (
 // A native date input always holds YYYY-MM-DD regardless of how the browser
 // displays it, so convert to MM/DD/YYYY on the way out to keep the emails and
 // the subject line in the format Nikki reads.
+// Seasonal: shown only while <html> has .theme-christmas (see globals.css).
+// Berry red rather than cartoon red, with cream fur and a faint gold edge,
+// so it sits with the black-and-gold logo instead of fighting it.
+const SantaHat = () => (
+  <svg
+    className="sip-santa-hat"
+    viewBox="0 0 200 180"
+    aria-hidden="true"
+    focusable="false"
+  >
+    <defs>
+      <linearGradient id="santaRed" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stopColor="#D42A4C" />
+        <stop offset="0.55" stopColor="#A8123A" />
+        <stop offset="1" stopColor="#6A0A24" />
+      </linearGradient>
+      <linearGradient id="santaFur" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor="#FFF8EC" />
+        <stop offset="1" stopColor="#E9D8BC" />
+      </linearGradient>
+      <radialGradient id="santaPom" cx="0.38" cy="0.35" r="0.7">
+        <stop offset="0" stopColor="#FFFDF8" />
+        <stop offset="1" stopColor="#E4D1B2" />
+      </radialGradient>
+    </defs>
+    {/* Cone, with the tip flopping over to the right */}
+    <path
+      d="M26 152 C36 96 78 44 132 28 C158 20 182 34 184 66 L174 70 C170 54 158 48 148 54 C160 82 168 116 174 152 Z"
+      fill="url(#santaRed)"
+    />
+    {/* Soft highlight down the left of the cone */}
+    <path
+      d="M44 146 C54 100 86 58 128 40 C104 62 76 100 62 146 Z"
+      fill="#FFFFFF"
+      opacity="0.12"
+    />
+    {/* Fur brim */}
+    <rect x="12" y="136" width="176" height="36" rx="18" fill="url(#santaFur)" />
+    <rect
+      x="12"
+      y="136"
+      width="176"
+      height="36"
+      rx="18"
+      fill="none"
+      stroke="#FFC86A"
+      strokeOpacity="0.45"
+      strokeWidth="1.5"
+    />
+    {/* Pom-pom */}
+    <circle cx="180" cy="76" r="16" fill="url(#santaPom)" />
+    <circle
+      cx="180"
+      cy="76"
+      r="16"
+      fill="none"
+      stroke="#FFC86A"
+      strokeOpacity="0.4"
+      strokeWidth="1.2"
+    />
+  </svg>
+);
+
 function toUsDate(value: string) {
   const [y, m, d] = value.split("-");
   return y && m && d ? `${m}/${d}/${y}` : value;
@@ -558,16 +621,19 @@ export default function Page() {
       <section className="relative mx-auto max-w-6xl px-6 pb-16 pt-16 text-center">
         <div className="mx-auto max-w-3xl">
           <div className="mt-10 flex justify-center">
-            <div className="sip-logo-circle sip-logo-float">
-
-              <Image
-                src="/logo-v2.png"
-                alt="Sip & Slay logo"
-                width={1254}
-                height={1254}
-                priority
-                className="sip-logo-image"
-              />
+            {/* The float lives on this wrapper so the hat bounces with the orb. */}
+            <div className="sip-logo-float relative">
+              <div className="sip-logo-circle">
+                <Image
+                  src="/logo-v2.png"
+                  alt="Sip & Slay logo"
+                  width={1254}
+                  height={1254}
+                  priority
+                  className="sip-logo-image"
+                />
+              </div>
+              <SantaHat />
             </div>
           </div>
 

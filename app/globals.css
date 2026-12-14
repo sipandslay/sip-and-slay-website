@@ -175,6 +175,106 @@ body {
   }
 }
 
+/* ---- Christmas theme ----
+   Everything seasonal hangs off the .theme-christmas class on <html> in
+   app/layout.tsx. Delete that class and the site is back to plain sparkles
+   with no hat; nothing else needs touching.
+
+   Snow replaces the sparkles: two tiled layers falling at different speeds.
+   The near layer (600px tile) falls one tile per loop. The far layer is a
+   child of it, so it inherits that fall; it climbs back half of it on the same
+   32s clock, for a net fall of 300px, which is exactly one far tile. The jump
+   at the end of each loop is then a whole tile for both layers, so it is
+   invisible. The element is stretched one near tile above the viewport (and a
+   little to each side, for the sway) so falling never uncovers an empty strip. */
+.theme-christmas .sip-sparkles {
+  inset: -600px -40px 0 -40px;
+  background-image: url("/snow-near.svg");
+  background-size: 600px 600px;
+  opacity: 0.9;
+  filter: none;
+  animation:
+    sipSnowFall 32s linear infinite,
+    sipSnowSway 5.5s ease-in-out infinite alternate;
+}
+
+.theme-christmas .sip-sparkles::after {
+  background-image: url("/snow-far.svg");
+  background-size: 300px 300px;
+  opacity: 0.75;
+  animation:
+    sipSnowFallFar 32s linear infinite,
+    sipSnowSwayFar 7.5s ease-in-out infinite alternate;
+}
+
+@keyframes sipSnowFall {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 600px, 0);
+  }
+}
+
+@keyframes sipSnowFallFar {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(0, -300px, 0);
+  }
+}
+
+/* Sway uses the separate `translate` property so it stacks on the fall's
+   `transform` instead of replacing it. */
+@keyframes sipSnowSway {
+  from {
+    translate: -12px 0;
+  }
+  to {
+    translate: 12px 0;
+  }
+}
+
+@keyframes sipSnowSwayFar {
+  from {
+    translate: 8px 0;
+  }
+  to {
+    translate: -8px 0;
+  }
+}
+
+/* Santa hat on the hero orb. Hidden unless the theme is on. It sits on the
+   wrapper, not inside .sip-logo-circle, because the circle clips its contents.
+   Placed so the brim's centre sits just inside the circle's rim, 25 degrees
+   right of top, then tilted 25 degrees about that point so the brim wraps over
+   the edge the way a hat would. */
+.sip-santa-hat {
+  display: none;
+}
+
+.theme-christmas .sip-santa-hat {
+  display: block;
+  position: absolute;
+  z-index: 4;
+  width: 36%;
+  left: 51%;
+  top: -20.5%;
+  transform-origin: 50% 91.7%;
+  transform: rotate(25deg);
+  pointer-events: none;
+  filter: drop-shadow(0 10px 18px rgba(0, 0, 0, 0.55))
+    drop-shadow(0 0 22px rgba(255, 79, 184, 0.18));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .theme-christmas .sip-sparkles,
+  .theme-christmas .sip-sparkles::after {
+    animation: none;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .sip-sparkles,
   .sip-sparkles::after,

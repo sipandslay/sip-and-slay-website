@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <defs>
+    <radialGradient id="w"><stop offset="0" stop-color="#fff"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g"><stop offset="0" stop-color="#FFF1D6"/><stop offset="0.5" stop-color="#FFC86A" stop-opacity="0.55"/><stop offset="1" stop-color="#FFC86A" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g fill="url(#w)">
+    <circle cx="225.3" cy="7.8" r="1.2" opacity="0.82"/>
+    <circle cx="89.7" cy="162.5" r="1.0" opacity="0.55"/>
+    <circle cx="60.8" cy="216.9" r="1.2" opacity="0.51"/>
+    <circle cx="197.9" cy="128.8" r="1.1" opacity="0.57"/>
+    <circle cx="22.6" cy="231.9" r="1.6" opacity="0.74"/>
+    <circle cx="246.9" cy="274.6" r="1.1" opacity="0.54"/>
+    <circle cx="273.0" cy="204.3" r="1.4" opacity="0.51"/>
+    <circle cx="287.7" cy="7.6" r="1.5" opacity="0.71"/>
+    <circle cx="228.6" cy="180.3" r="1.5" opacity="0.54"/>
+    <circle cx="25.5" cy="2.8" r="1.6" opacity="0.69"/>
+    <circle cx="181.5" cy="283.7" r="1.4" opacity="0.77"/>
+    <circle cx="57.6" cy="40.1" r="1.4" opacity="0.76"/>
+    <circle cx="298.2" cy="126.8" r="1.4" opacity="0.54"/>
+    <circle cx="202.1" cy="232.3" r="1.0" opacity="0.71"/>
+    <circle cx="119.1" cy="124.9" r="1.1" opacity="0.70"/>
+    <circle cx="166.8" cy="144.2" r="1.4" opacity="0.72"/>
+    <circle cx="70.3" cy="277.2" r="1.5" opacity="0.58"/>
+    <circle cx="131.0" cy="256.5" r="1.5" opacity="0.52"/>
+    <circle cx="288.7" cy="240.3" r="1.4" opacity="0.64"/>
+    <circle cx="170.2" cy="216.5" r="1.5" opacity="0.73"/>
+    <circle cx="107.3" cy="23.8" r="1.5" opacity="0.54"/>
+    <circle cx="262.1" cy="81.2" r="1.5" opacity="0.65"/>
+    <circle cx="118.5" cy="56.3" r="1.5" opacity="0.78"/>
+    <circle cx="176.7" cy="69.4" r="1.4" opacity="0.82"/>
+    <circle cx="101.4" cy="204.9" r="1.5" opacity="0.57"/>
+    <circle cx="263.2" cy="34.8" r="1.4" opacity="0.55"/>
+  </g>
+  <g fill="url(#g)">
+    <circle cx="87.3" cy="70.7" r="2.0" opacity="0.87"/>
+    <circle cx="11.1" cy="40.8" r="1.8" opacity="0.83"/>
+    <circle cx="152.6" cy="36.6" r="1.8" opacity="0.71"/>
+    <circle cx="261.6" cy="169.0" r="2.2" opacity="0.78"/>
+  </g>
+</svg>

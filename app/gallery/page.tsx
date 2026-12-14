@@ -1,67 +1,16 @@
-import { PhotoCard, type Photo } from "./GalleryCards";
+import { ClipCard, PhotoCard } from "./GalleryCards";
+import { loadGallery } from "./media";
 
 export const metadata = {
-  title: "Event Photos | Sip & Slay LLC Gallery",
+  title: "Events | Sip & Slay LLC Gallery",
   description:
     "Real Sip & Slay event setups across Chicagoland — styled bar carts, custom menus and the details that finish a room.",
 };
 
-const photos: Photo[] = [
-  {
-    src: "/gallery/events/event-setup.jpg",
-    alt: "Sip & Slay bar cart styled with a custom mocktail menu, gold accents and tip station",
-    width: 1800,
-    height: 1350,
-  },
-  {
-    src: "/gallery/events/backyard-bar-cart.jpg",
-    alt: "Sip & Slay backyard bar cart setup with custom cocktail menu and string lights",
-    width: 1920,
-    height: 2400,
-  },
-  {
-    src: "/gallery/events/setup.jpeg",
-    alt: "Sip & Slay event setup at a Chicagoland event",
-    width: 1795,
-    height: 2400,
-  },
-  {
-    src: "/gallery/events/setup1.jpeg",
-    alt: "Sip & Slay event setup at a Chicagoland event",
-    width: 4284,
-    height: 5712,
-  },
-  {
-    src: "/gallery/events/setup2.jpeg",
-    alt: "Sip & Slay event setup at a Chicagoland event",
-    width: 2400,
-    height: 1795,
-  },
-  {
-    src: "/gallery/events/setup3.jpeg",
-    alt: "Sip & Slay event setup at a Chicagoland event",
-    width: 4284,
-    height: 5712,
-  },
-  {
-    src: "/gallery/events/setup4.jpg",
-    alt: "Sip & Slay event setup at a Chicagoland event",
-    width: 5712,
-    height: 4284,
-  },
-  {
-    src: "/gallery/events/setup5.jpg",
-    alt: "Sip & Slay event setup at a Chicagoland event",
-    width: 4032,
-    height: 3024,
-  },
-  {
-    src: "/gallery/events/setup6.jpg",
-    alt: "Sip & Slay event setup at a Chicagoland event",
-    width: 4284,
-    height: 5712,
-  },
-];
+// Everything in public/gallery/events, newest upload first, with the featured
+// photo (the bartender portrait) pinned to the top. Order and alt text live in
+// media.json; run `npm run gallery` after adding files.
+const items = loadGallery("events", "Sip & Slay event setup at a Chicagoland event");
 
 export default function EventPhotosPage() {
   return (
@@ -70,10 +19,21 @@ export default function EventPhotosPage() {
         Book with us today and have your event slayed!
       </p>
 
-      <div className="grid items-start gap-5 sm:gap-6 sm:grid-cols-2">
-        {photos.map((item) => (
-          <PhotoCard key={item.src} item={item} />
-        ))}
+      {/* The featured photo takes a 2x2 block and videos a 1x2 column, so the
+          grid packs densely: later tiles fill any gap those leave rather than
+          leaving holes. */}
+      <div className="grid grid-flow-dense gap-5 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
+        {items.map((item) =>
+          item.kind === "video" ? (
+            <ClipCard key={item.src} item={item} fill className="sm:row-span-2" />
+          ) : (
+            <PhotoCard
+              key={item.src}
+              item={item}
+              className={item.featured ? "sm:col-span-2 sm:row-span-2" : ""}
+            />
+          ),
+        )}
       </div>
     </>
   );

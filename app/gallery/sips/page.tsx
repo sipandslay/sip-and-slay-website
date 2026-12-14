@@ -1,4 +1,5 @@
-import { ClipCard, PhotoCard, SectionLabel, type Clip, type Photo } from "../GalleryCards";
+import { ClipCard, PhotoCard, SectionLabel } from "../GalleryCards";
+import { loadGallery } from "../media";
 
 export const metadata = {
   title: "Sips & Sweets | Sip & Slay LLC Gallery",
@@ -6,35 +7,11 @@ export const metadata = {
     "Signature cocktails, mocktails, waffle pops and ice cream sundaes in motion — the Sip & Slay product up close.",
 };
 
-const clips: Clip[] = [
-  // Dimensions are the VIDEO's, not the poster's. The posters are cropped
-  // stills at different ratios, and sizing the card to them letterboxed the
-  // actual 9:16 footage inside it.
-  { src: "/gallery/sips/clip1.mp4", poster: "/gallery/sips/clip1-poster.png", width: 480, height: 854 },
-  { src: "/gallery/sips/clip2.mp4", poster: "/gallery/sips/clip2-poster.png", width: 480, height: 854 },
-  { src: "/gallery/sips/clip3.mp4", poster: "/gallery/sips/clip3-poster.jpg", width: 576, height: 1024 },
-];
-
-const stills: Photo[] = [
-  {
-    src: "/gallery/sips/event-drinks.jpg",
-    alt: "Sip & Slay signature mocktails poured and garnished at a Chicago event",
-    width: 1469,
-    height: 1918,
-  },
-  {
-    src: "/gallery/sips/dessert-drink-spread.png",
-    alt: "Sip & Slay dessert and drink spread — waffle pops, ice cream sundaes and flavored drinks under the neon sign",
-    width: 1122,
-    height: 1402,
-  },
-  {
-    src: "/gallery/sips/sip.jpg",
-    alt: "Sip & Slay signature drink served at a Chicagoland event",
-    width: 4284,
-    height: 5712,
-  },
-];
+// Newest upload first within each section. Order and alt text live in
+// media.json; run `npm run gallery` after adding files.
+const items = loadGallery("sips", "Sip & Slay signature drink served at a Chicagoland event");
+const clips = items.filter((item) => item.kind === "video");
+const stills = items.filter((item) => item.kind === "photo");
 
 export default function SipsAndSweetsPage() {
   return (
@@ -45,7 +22,7 @@ export default function SipsAndSweetsPage() {
 
       <SectionLabel>In Motion</SectionLabel>
 
-      <div className="grid gap-5 sm:gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-5 sm:gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {clips.map((item) => (
           <ClipCard key={item.src} item={item} />
         ))}
