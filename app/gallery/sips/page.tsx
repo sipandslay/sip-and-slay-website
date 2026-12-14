@@ -31,9 +31,13 @@ export default function SipsAndSweetsPage() {
       <div className="mt-14">
         <SectionLabel>The Spread</SectionLabel>
 
-        <div className="grid items-start gap-5 sm:gap-6 sm:grid-cols-2">
+        {/* Two per row, and an odd one out is centred on the last row rather
+            than left hanging on the left. A grid cannot centre a leftover
+            item, so this wraps instead, with each tile half the row less half
+            the gap. */}
+        <div className="flex flex-wrap justify-center gap-5 sm:gap-6">
           {stills.map((item) => (
-            <PhotoCard key={item.src} item={item} />
+            <PhotoCard key={item.src} item={item} className="w-full sm:w-[calc(50%-0.75rem)]" />
           ))}
         </div>
       </div>
